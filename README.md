@@ -8,6 +8,7 @@ An Android live wallpaper that puts up a new picture **or video** each time you 
 - Updates itself from GitHub releases
 
 See the [wiki](../../wiki) for how to use it.
+
 <p align="right">
   <a href="https://www.buymeacoffee.com/bornaradusin">
     <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" width="140">
